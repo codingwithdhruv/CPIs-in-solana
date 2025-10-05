@@ -1,0 +1,6 @@
+[workspace]
+members = [
+  "programs/double",
+  "programs/cpi",
+]
+resolver = "2"

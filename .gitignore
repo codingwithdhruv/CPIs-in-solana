@@ -1,0 +1,11 @@
+client/node_modules/
+client/*.so 
+**/target/
+*.DS_Store
+# Editors & OS
+.vscode/
+.idea/
+*.log
+# Bun
+client/.bun/
+bun.lockb
